@@ -2,6 +2,10 @@
 
 Thanks for your interest. This document covers the contribution flow and the non-negotiable rules for this repo.
 
+## Prototype status
+
+Entros paused the Android devnet verifier. Use the setup and checks below to reproduce the retained prototype.
+
 ## Getting set up
 
 1. Install Node 24.22.1 from `.nvmrc`.

@@ -13,6 +13,10 @@ Please include:
 
 We will acknowledge within 72 hours and provide a timeline for a fix.
 
+## Support status
+
+The Android Solana devnet prototype is paused. Use this policy for reports about the retained source and bindings.
+
 ## Scope
 
 In scope:

@@ -1,6 +1,6 @@
 # entros-mobile
 
-> **Status:** This repository holds a paused secondary R&D Android and Solana Mobile devnet client with zero active release schedule. Entros paused mobile client development and lists active engineering priorities at [entros.io/roadmap](https://entros.io/roadmap).
+> **Status:** Entros paused this Android Solana devnet verification prototype. This repository preserves the source and build instructions. See the [Entros website](https://entros.io) for the active product direction.
 
 Native mobile verification client for the [Entros Protocol](https://entros.io). The application targets Android and the Solana Mobile ecosystem.
 
